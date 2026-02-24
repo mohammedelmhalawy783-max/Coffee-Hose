@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Hose</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Landing Page Specific */
+body, html {
+  height: 100%;
+}
+
+.landing {
+  background: url(photo-1509042239860-f550ce710b93.jpg) no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0,0,0,0.5);
+}
+
+.navbar .logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+/* Landing Content */
+.landing-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  color: rgb(255, 255, 255);
+}
+.landing-content span {
+  color: #674636;
+}
+
+.landing-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  max-width: 500px;
+}
+
+.landing-content .btn {
+  font-size: 18px;
+  padding: 12px 25px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .navbar {
+    padding: 15px 30px;
+  }
+  .landing-content {
+    padding-left: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .landing-content h1 {
+    font-size: 32px;
+  }
+  .landing-content .btn {
+    margin-top: 15px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="landing">
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="#" class="logo"><img src="https://cdn-icons-png.flaticon.com/512/924/924514.png" width="40">Coffee Hose</a>
+  </div>
+
+  <!-- Landing Content -->
+  <div class="landing-content">
+    <div>
+      <h1>Start <span><b>Your Day</b></span> with the Perfect <span><b>Coffee</b></span> Experience</h1>
+      <a href="menu.html" class="btn">View Menu</a>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
